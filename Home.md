@@ -14,6 +14,7 @@ https://michael093@bitbucket.org/michael093/smtpclient.git
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
+
 ## Android
 * hdhfghgh
 * hdhfghgh
@@ -21,13 +22,15 @@ https://michael093@bitbucket.org/michael093/smtpclient.git
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
+
 ## Angular
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
-* hdhfghgh
+* [Sample projects](angular/sampleprojects)
+
 ## Grunt
 * hdhfghgh
 * hdhfghgh
