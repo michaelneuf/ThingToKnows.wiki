@@ -29,7 +29,7 @@ https://michael093@bitbucket.org/michael093/smtpclient.git
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
-* [Sample projects](angular/sampleprojects)
+* [Sample projects](angular-sample-projects)
 
 ## Grunt
 * hdhfghgh
