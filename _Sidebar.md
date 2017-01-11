@@ -1,7 +1,7 @@
-[Java](java_intro)
+[Java](java)
 
-[Android](android_intro)
+[Android](android)
 
-[Angular](angular_intro)
+[Angular](angular)
 
-[Grunt](grunt_intro)
+[Grunt](grunt)
