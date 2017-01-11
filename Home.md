@@ -36,3 +36,7 @@ https://michael093@bitbucket.org/michael093/smtpclient.git
 * hdhfghgh
 * hdhfghgh
 * hdhfghgh
+
+## Things to do
+* Try using Proguard to remove all unused code, and therefore reduce APK size.
+* Use this wiki to get inspiration on making a wiki : [https://github.com/d3/d3/wiki](https://github.com/d3/d3/wiki)
