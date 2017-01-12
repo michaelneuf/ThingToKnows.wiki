@@ -14,4 +14,5 @@ Tuto : https://developer.android.com/training/volley/simple.html
 
 ## Picasso
 > To manage image downloading
+
 [Picasso official website](http://square.github.io/picasso/)
