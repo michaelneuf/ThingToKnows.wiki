@@ -11,3 +11,7 @@ Tuto : https://developer.android.com/training/volley/simple.html
 > To make http request link to a WebService
 
 [Retrofit official website](http://square.github.io/retrofit/)
+
+## Picasso
+> To manage image downloading
+[Picasso official website](http://square.github.io/picasso/)
