@@ -18,8 +18,8 @@ https://michael093@bitbucket.org/michael093/smtpclient.git
 * hdhfghgh
 * hdhfghgh
 * [A tester](Android-a-tester)
-* Useful links
-* [Other](android-other)
+* [Useful links](Useful-links)
+* [Other](Android-other)
 
 ## Angular
 * hdhfghgh
