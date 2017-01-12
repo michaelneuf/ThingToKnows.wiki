@@ -18,4 +18,4 @@ Tuto : https://developer.android.com/training/volley/simple.html
 ## Glide
 > To manage image downloading (Same as Picasso but better for image caching in memory but worst in term of method number-bad for multidex)
 
-[Glideofficial website](https://github.com/bumptech/glide)
+[Glide official website](https://github.com/bumptech/glide)
