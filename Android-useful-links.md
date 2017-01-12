@@ -1,17 +1,35 @@
+Tool that help you to generate 9patch image
+
 <http://draw9patch.com/>
+***
+Tool to generate xml gradient file
 
 <http://angrytools.com/gradient/>
+***
+Tool to generate icon launcher in multiple resolution with little editor
 
 <https://www.gieson.com/Library/projects/utilities/icon_slayer/>
+***
+App design inspiration
 
 <http://androidniceties.tumblr.com/>
+***
+Huge number of library for mobile
 
 <http://www.appance.com/>
+***
+App design inspiration
 
 <https://dribbble.com/>
+***
+Huge number of library for android
 
 <https://android-arsenal.com/>
+***
+Generate an online demo of an application
 
 <https://appetize.io/>
+***
+Huge library of android icon (can edit size and color)
 
 <https://materialdesignicons.com/>
