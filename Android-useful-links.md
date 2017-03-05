@@ -35,3 +35,8 @@ Huge library of android icon (can edit size and color)
 <https://thenounproject.com>
 
 <https://materialdesignicons.com/>
+
+***
+Create animated view
+
+https://github.com/airbnb/lottie-android
