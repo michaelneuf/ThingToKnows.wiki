@@ -5,37 +5,15 @@ https://michael093@bitbucket.org/michael093/smtpclient.git
 
 # Table of contents
 ## Java
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
 * [A tester](Java-a-tester)
 
 ## Android
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
 * [A tester](Android-a-tester)
 * [Useful links](Android-useful-links)
 * [Other](Android-other)
 
 ## Angular
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
 * [Sample projects](angular-sample-projects)
-
-## Grunt
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
-* hdhfghgh
 
 ## Things to do
 * Try [SonarQube](https://www.sonarqube.org/) for code quality
