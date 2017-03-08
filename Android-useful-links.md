@@ -39,4 +39,8 @@ Huge library of android icon (can edit size and color)
 ***
 Create animated view
 
-https://github.com/airbnb/lottie-android
+<https://github.com/airbnb/lottie-android>
+***
+Generate Plain Old Java Objects from JSON or JSON-Schema
+
+<http://www.jsonschema2pojo.org>
