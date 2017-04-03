@@ -59,9 +59,6 @@ Vous pouvez voir qu'il a sauvegardé l'ancienne version de votre entité dans un
 Il faudra répéter ces commandes
 ```shell
 > php bin/console doctrine:schema:update --dump-sql
-```
-puis
-```shell
 > php bin/console doctrine:schema:update --force
 ```
 pour mettre à jour la base de données.
