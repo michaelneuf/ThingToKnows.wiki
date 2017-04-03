@@ -47,7 +47,7 @@ Comme je vous l'ai dit, nous allons utiliser les annotations, qui sont d'ailleur
 
 On commence à saisir le nom de nos champs. Lisez bien ce qui est inscrit avant : Doctrine2 va ajouter automatiquement l'id, de ce fait, pas besoin de le redéfinir ici. On entre donc notre date :date.
 
-##Modifier une Entité
+## Modifier une Entité
 
 Pour modifier une entité, il suffit de lui créer un attribut et de lui attacher l'annotation correspondante. 
 ```shell
