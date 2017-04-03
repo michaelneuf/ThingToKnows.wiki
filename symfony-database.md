@@ -63,6 +63,19 @@ Il faudra répéter ces commandes
 ```
 pour mettre à jour la base de données.
 
+## Ajouter une entity dans la base de donnée
+```php
+// On récupère l'EntityManager
+$em = $this->getDoctrine()->getManager();
+
+// Étape 1 : On « persiste » l'entité
+$em->persist($advert);
+
+// Étape 2 : On « flush » tout ce qui a été persisté avant
+// Ajout des élements en BD
+$em->flush();
+```
+
 ## Créer ou mettre à jour une table
 ```shell
 > php bin/console doctrine:schema:update --dump-sql
