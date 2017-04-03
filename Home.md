@@ -14,6 +14,7 @@
 * [Sample projects](angular-sample-projects)
 
 ## Symfony 3
+Create project : `> php symfony.phar new Dossier` 
 * [Manipulate database](symfony-database)
 ## Things to do
 * Try [SonarQube](https://www.sonarqube.org/) for code quality
