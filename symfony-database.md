@@ -63,7 +63,7 @@ Il faudra répéter ces commandes
 ```
 pour mettre à jour la base de données.
 
-## Ajouter une entity dans la base de donnée
+## Ajouter et Modifier une entity dans la BD
 ```php
 // On récupère l'EntityManager
 $em = $this->getDoctrine()->getManager();
