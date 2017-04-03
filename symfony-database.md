@@ -56,6 +56,16 @@ Pour modifier une entité, il suffit de lui créer un attribut et de lui attache
 C'est une commande qui génère les entités en fonction du mapping que Doctrine connaît. Lorsque vous faites votre mapping en YAML, il peut générer toute votre entité. Dans notre cas, nous faisons notre mapping en annotation, alors nous avons déjà défini l'attribut et son annotation. La commande va donc générer ce qu'il manque : le getter et le setter !
 Vous pouvez voir qu'il a sauvegardé l'ancienne version de votre entité dans un fichier nommé Advert.php~: vérifiez toujours son travail, et si celui-ci ne vous convient pas, vous avez votre sauvegarde. Si tout est OK, vous pouvez supprimer ce fichier.php~ 
 
+Il faudra répéter ces commandes
+```shell
+> php bin/console doctrine:schema:update --dump-sql
+```
+puis
+```shell
+> php bin/console doctrine:schema:update --force
+```
+pour mettre à jour la base de données.
+
 ## Créer ou mettre à jour une table
 ```shell
 > php bin/console doctrine:schema:update --dump-sql
