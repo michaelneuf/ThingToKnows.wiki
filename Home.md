@@ -13,6 +13,8 @@
 ## Angular
 * [Sample projects](angular-sample-projects)
 
+## Symfony 3
+* [Manipulate database](symfony-database)
 ## Things to do
 * Try [SonarQube](https://www.sonarqube.org/) for code quality
 * Try using Proguard to remove all unused code, and therefore reduce APK size.
