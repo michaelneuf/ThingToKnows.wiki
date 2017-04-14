@@ -17,6 +17,10 @@
 * [Create Project](symfony-init)
 * [Manipulate database](symfony-database)
 * [Useful links](Symfony-useful-links)
+
+## Bootstrap
+* [Useful links](Bootstrap-useful-links)
+
 ## Things to do
 * Try [SonarQube](https://www.sonarqube.org/) for code quality
 * Try using Proguard to remove all unused code, and therefore reduce APK size.
