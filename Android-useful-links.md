@@ -44,3 +44,8 @@ Create animated view
 Generate Plain Old Java Objects from JSON or JSON-Schema
 
 <http://www.jsonschema2pojo.org>
+
+***
+Database update without delete data
+
+<https://stackoverflow.com/questions/8425861/how-do-i-upgrade-a-database-without-removing-the-data-that-the-user-input-in-the>
