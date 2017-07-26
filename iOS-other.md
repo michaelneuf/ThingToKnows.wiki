@@ -9,7 +9,13 @@
 ...
 ```
 
+**Dependencies**
+
+Add this extension file to use _xxxxx_**.localized()**
+
+[https://github.com/michaelneuf/ThingToKnows/blob/lucas093-iOS/StringExtension.swift](https://github.com/michaelneuf/ThingToKnows/blob/lucas093-iOS/StringExtension.swift)
+
 **Usage in swift:**
 ```
-self.navigationItem.title = "home:title".localized()
+self.navigationItem.title = "home:title"**.localized()**
 ```
