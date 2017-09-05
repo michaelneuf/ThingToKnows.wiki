@@ -25,6 +25,11 @@ For example, this will add `inflate` function to `ViewGroup` class:
         return LayoutInflater.from(context).inflate(layoutId, this, false)
     }
 
+
+## Android Extensions
+Android library to add convenients extension method.
+Add `apply plugin: 'kotlin-android-extensions'` to build.gradle
+
 ## Values and Variable
 Use `var` for variables and `val` for constants. The variable type is automatic but can be specified.
 There is no primitive types, we don’t use “double” but “Double”. This is because everything in Kotlin is an object.
