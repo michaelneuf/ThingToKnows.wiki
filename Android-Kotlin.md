@@ -102,4 +102,5 @@ _Hello_
 _Hello_
 
 ## Other
-`;` are optional.
+* `;` are optional.
+* In order to create a new object in Kotlin you don’t need to use the “new” keyword.
