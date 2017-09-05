@@ -1,3 +1,11 @@
+## Classes and interfaces
+    interface MyInterface {
+        fun bar()
+        fun foo() {
+          // optional body
+        }
+    }
+
 ## Extend and Implement
 Use ':' to extend or implement.
 
