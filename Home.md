@@ -8,6 +8,7 @@
 * [A tester](Android-a-tester)
 * [Useful links](Android-useful-links)
 * [Sample projects](Android-sample-projects)
+* [Kotlin](Android-kotlin)
 * [Other](Android-other)
 
 ## iOS
