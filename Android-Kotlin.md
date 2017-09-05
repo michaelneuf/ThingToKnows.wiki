@@ -1,4 +1,10 @@
 ## Classes and interfaces
+### Data Classes
+Useful to create model classes. It create getter/setter, equals/hashCode, toString(), copy()
+
+`data class Book(var author: String, var title: String)`
+
+### Interfaces
     interface MyInterface {
         fun bar()
         fun foo() {
