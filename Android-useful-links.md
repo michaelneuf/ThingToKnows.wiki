@@ -54,3 +54,8 @@ Database update without delete data
 Create custom view
 
 <http://trickyandroid.com/protip-inflating-layout-for-your-custom-view>
+
+***
+Learn Kotlin for Android App
+
+<https://android.jlelse.eu/learn-kotlin-while-developing-an-android-app-introduction-567e21ff9664>
