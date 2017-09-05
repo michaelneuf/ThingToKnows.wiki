@@ -12,6 +12,19 @@ or
 
 `fun main(args: Array<String>) : String { ... }`
 
+We can define default values in the parameters of a function:
+
+`fun inflate(layoutId: Int, attachToRoot: Boolean = false): View {}`
+
+## Extension Functions
+Extension functions allow us to extend the functionality of a class by adding new functions.
+
+For example, this will add `inflate` function to `ViewGroup` class:
+
+    fun ViewGroup.inflate(layoutId: Int): View {
+        return LayoutInflater.from(context).inflate(layoutId, this, false)
+    }
+
 ## Values and Variable
 Use `var` for variables and `val` for constants. The variable type is automatic but can be specified.
 There is no primitive types, we don’t use “double” but “Double”. This is because everything in Kotlin is an object.
