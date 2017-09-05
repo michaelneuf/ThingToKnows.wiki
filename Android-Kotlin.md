@@ -24,8 +24,11 @@ There is no primitive types, we don’t use “double” but “Double”. This 
     var size : Double = 30.0
     var time : Float = 15f
 
+## Nullable
+Use `?` to make a variable nullable.
+
+    val context : Context? = null
+    val res = context?.getResources() // not crash, res will be null
+
 ## Other
 `;` are optional.
-
-Use `?` to make a variable nullable.
-`var ok : String? = null`
