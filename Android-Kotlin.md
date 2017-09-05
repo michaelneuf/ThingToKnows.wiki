@@ -6,8 +6,26 @@ Use ':' to extend or implement.
 ## Functions
 Use the “fun” keyword and the return type is added to the end. Don't specify return type if it returns void.
 
-`fun main(args: Array<String>) { ... }`
+`fun main() { ... }`
 
 or
 
 `fun main(args: Array<String>) : String { ... }`
+
+## Values and Variable
+Use `var` for variables and `val` for constants. The variable type is automatic but can be specified.
+There is no primitive types, we don’t use “double” but “Double”. This is because everything in Kotlin is an object.
+
+    val price = 100                  // Int
+    price = 30                       // don't compile! it's a constant
+    var total = price * 3            // Int
+    val name = "Juancho"             // String
+    val lastname : String = "Keddit" // explicit type definition
+    var size : Double = 30.0
+    var time : Float = 15f
+
+## Other
+`;` are optional.
+
+Use `?` to make a variable nullable.
+`var ok : String? = null`
