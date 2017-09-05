@@ -62,5 +62,28 @@ Use `?` to make a variable nullable.
     val context : Context? = null     // Ok!
     val res = context?.getResources() // not crash, res will be null
 
+
+## Delegated Properties
+### Lazy properties
+Lazy property will be executed just when you use it and just the first time.
+
+    val lazyValue: String by lazy {
+        println("computed!")
+        "Hello"
+    }
+
+    fun main(args: Array<String>) {
+        println(lazyValue)
+        println(lazyValue)
+    }
+
+This example prints:
+
+_computed!_
+
+_Hello_
+
+_Hello_
+
 ## Other
 `;` are optional.
