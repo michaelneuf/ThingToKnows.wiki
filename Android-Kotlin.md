@@ -30,6 +30,15 @@ For example, this will add `inflate` function to `ViewGroup` class:
 Android library to add convenients extension method.
 Add `apply plugin: 'kotlin-android-extensions'` to build.gradle
 
+It allows us to avoid using `findViewById`
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/news_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+We are going to be able to access **news_list** directly now: **`news_list`**`.setHasFixedSize(true)`
+
 ## Values and Variable
 Use `var` for variables and `val` for constants. The variable type is automatic but can be specified.
 There is no primitive types, we don’t use “double” but “Double”. This is because everything in Kotlin is an object.
