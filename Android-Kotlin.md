@@ -115,3 +115,6 @@ Create a range of numbers (Int, Long and Char types) by using an expression like
 ## Other
 * `;` are optional.
 * In order to create a new object in Kotlin you don’t need to use the “new” keyword.
+* Create a modifiable list `val news = mutableListOf<RedditNewsItem>()`
+* Exclude items from a list with `filter` : `list.filter { condition }`. Use `it` for a reference to each element
+* `Map` is used to transform a list: `list.map { it as String }`. Use `it` for a reference to each element
