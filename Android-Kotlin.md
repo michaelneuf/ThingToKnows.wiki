@@ -107,6 +107,11 @@ _Hello_
 
 _Hello_
 
+## Range
+Create a range of numbers (Int, Long and Char types) by using an expression like `1`**`..`**`10`
+
+`for (i in 1..10) {}`
+
 ## Other
 * `;` are optional.
 * In order to create a new object in Kotlin you don’t need to use the “new” keyword.
