@@ -32,5 +32,4 @@
 * Try [SonarQube](https://www.sonarqube.org/) for code quality
 * Try using Proguard to remove all unused code, and therefore reduce APK size.
 * Try to use [AccountManager](https://developer.android.com/reference/android/accounts/AccountManager.html) and make a sample project on bitbucket to demonstrate it
-* Use this wiki to get inspiration on making a wiki : [https://github.com/d3/d3/wiki](https://github.com/d3/d3/wiki)
 * Try [Jenkins](https://jenkins.io/)
