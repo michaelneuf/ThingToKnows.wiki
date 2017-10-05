@@ -33,3 +33,4 @@
 * Try using Proguard to remove all unused code, and therefore reduce APK size.
 * Try to use [AccountManager](https://developer.android.com/reference/android/accounts/AccountManager.html) and make a sample project on bitbucket to demonstrate it
 * Try [Jenkins](https://jenkins.io/)
+* Try [Gatling](https://gatling.io)
