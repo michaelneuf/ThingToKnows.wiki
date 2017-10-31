@@ -34,3 +34,4 @@
 * Try to use [AccountManager](https://developer.android.com/reference/android/accounts/AccountManager.html) and make a sample project on bitbucket to demonstrate it
 * Try [Jenkins](https://jenkins.io/)
 * Try [Gatling](https://gatling.io)
+* Frontend cheatsheet [Here](https://medium.freecodecamp.org/modern-frontend-hacking-cheatsheets-df9c2566c72a)
