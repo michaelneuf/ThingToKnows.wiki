@@ -5,7 +5,7 @@
 * [A tester](Java-a-tester)
 
 ## Android
-* [A tester](Android-a-tester)
+* [Libraries](Android-libraries)
 * [Useful links](Android-useful-links)
 * [Sample projects](Android-sample-projects)
 * [Kotlin](Android-kotlin)
