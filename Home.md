@@ -28,6 +28,9 @@
 ## Bootstrap
 * [Useful links](Bootstrap-useful-links)
 
+## Design
+* [Useful links](Design-useful-links)
+
 ## Things to do
 * Try [SonarQube](https://www.sonarqube.org/) for code quality
 * Try using Proguard to remove all unused code, and therefore reduce APK size.
