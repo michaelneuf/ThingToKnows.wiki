@@ -118,4 +118,3 @@ Create a range of numbers (Int, Long and Char types) by using an expression like
 * Create a modifiable list `val news = mutableListOf<RedditNewsItem>()`
 * Exclude items from a list with `filter` : `list.filter { condition }`. Use `it` for a reference to each element
 * `Map` is used to transform a list: `list.map { it as String }`. Use `it` for a reference to each element
-* Try [Anko](https://github.com/Kotlin/anko)
